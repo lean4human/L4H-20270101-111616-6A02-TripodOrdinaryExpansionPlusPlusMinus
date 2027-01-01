@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The two finite side products end at the outer index. The merged factor occurs at twice the next index and the remaining tail starts at the outer index plus two.",
+      "clause": "ordinary-expansion-tower",
+      "conclusion": "The ordinary signed coefficients equal the second displayed single sum.",
+      "definitions": "The finite coefficient extractor uses the corresponding side spacing, leading monomial weights and tower factors from the pinned displayed definition.",
+      "dependencies": "The defining double sum is locally finite. Geometric expansion and the cited product rearrangements use units with constant term one.",
+      "hypotheses": "The fixed sign choices and any stated positive branch or tower condition apply to the coefficientwise formal integer series.",
+      "nonvacuity": "The stated sign choices can all be substituted in the integer series. The explicitly checked low-degree values give an instance of the intended domain.",
+      "quantifiers": "Every degree of the ordinary series with both side branches positive and tower negative.",
+      "scope_and_credit": "Andrews and El Bachraoui give this exact assertion in the frozen source. The stated coefficient comparison keeps the source's full degree range.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d2ea17ce1f82b97ce2f15af1de0d447441b7cac7508a416694dbcf0be835eff1",
+  "repository": "lean4human/L4H-20270101-111616-6A02-TripodOrdinaryExpansionPlusPlusMinus",
+  "reviewer_operation": "site-review-61b1ufCpBnUuDyqJaTgCmjQeJiksiPBewwe-el7yrQQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The assigned source proposition concerns every degree of the ordinary series with both side branches positive and tower negative. The ordinary signed coefficients equal the second displayed single sum. The two finite side products end at the outer index. The merged factor occurs at twice the next index and the remaining tail starts at the outer index plus two. The Lean clause preserves those restrictions and makes the corresponding assertion on integer coefficients.",
+  "source_digest": "153413220ff342708fafeed68f3961a47f39d2d952e2e1c3e2f969118f6c6d8d",
+  "target_id": "proposition"
+}
